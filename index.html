@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SolveMath — Math Question Solver</title>
+  <meta name="description" content="Solve math questions step by step with the easiest method." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="logo" aria-hidden="true">∑</div>
+      <h1>SolveMath</h1>
+      <p>Type any math question. Get the easiest method, step by step.</p>
+    </header>
+
+    <section class="card" aria-label="Math solver">
+      <label for="question">Your math question</label>
+      <textarea id="question" rows="5" maxlength="2000" placeholder="Example: Solve 2x + 5 = 17"></textarea>
+
+      <div class="row">
+        <label class="level">
+          Level
+          <select id="level">
+            <option value="school">School</option>
+            <option value="college">College</option>
+            <option value="advanced">Advanced</option>
+          </select>
+        </label>
+        <button id="solveBtn" type="button">Solve question</button>
+      </div>
+
+      <div class="examples" aria-label="Example questions">
+        <button type="button" data-q="Solve 2x + 5 = 17">2x + 5 = 17</button>
+        <button type="button" data-q="Find the derivative of x^3 + 2x">Derivative of x³ + 2x</button>
+        <button type="button" data-q="A train travels 120 km in 2 hours. What is its speed?">Speed word problem</button>
+        <button type="button" data-q="Simplify 15/25">Simplify 15/25</button>
+      </div>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <article id="resultBox" class="result" hidden>
+        <div class="result-head">
+          <h2>Solution</h2>
+          <button id="copyBtn" type="button" class="ghost">Copy</button>
+        </div>
+        <pre id="result"></pre>
+      </article>
+    </section>
+
+    <footer>Frontend on InfinityFree · Backend on Vercel · Powered by Muse via Meta Model API</footer>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

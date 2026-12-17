@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(160deg,#fff7ed,#eef2ff 55%,#ecfeff);color:#172033;min-height:100vh}
+.wrap{max-width:860px;margin:0 auto;padding:36px 18px 28px}
+.hero{text-align:center;margin-bottom:22px}
+.logo{width:64px;height:64px;margin:0 auto 12px;display:grid;place-items:center;border-radius:20px;background:#f97316;color:#fff;font-size:38px;font-weight:800;box-shadow:0 14px 30px rgba(249,115,22,.28)}
+h1{margin:0;font-size:clamp(36px,7vw,56px);letter-spacing:-.04em}
+.hero p{margin:8px 0 0;color:#5b6577;font-size:18px}
+.card{background:rgba(255,255,255,.92);border:1px solid #e5e7eb;border-radius:24px;padding:22px;box-shadow:0 20px 50px rgba(15,23,42,.10)}
+label{font-weight:700}
+textarea{width:100%;margin-top:10px;padding:16px;border:1.5px solid #d7dce5;border-radius:16px;font:inherit;font-size:17px;resize:vertical;outline:none;background:#fff}
+textarea:focus{border-color:#f97316;box-shadow:0 0 0 4px rgba(249,115,22,.15)}
+.row{display:flex;gap:14px;align-items:end;justify-content:space-between;margin-top:16px;flex-wrap:wrap}
+.level{display:grid;gap:7px}
+select{padding:12px 14px;border:1.5px solid #d7dce5;border-radius:12px;font:inherit;background:#fff}
+#solveBtn{border:0;border-radius:14px;padding:14px 24px;background:#f97316;color:#fff;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 10px 24px rgba(249,115,22,.28)}
+#solveBtn:hover{background:#ea580c}
+#solveBtn:disabled{opacity:.6;cursor:wait}
+.examples{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.examples button,.ghost{border:1px solid #e2e8f0;background:#f8fafc;color:#334155;border-radius:999px;padding:8px 13px;font:inherit;font-size:14px;cursor:pointer}
+.examples button:hover,.ghost:hover{background:#fff7ed;border-color:#fed7aa}
+.status{min-height:24px;color:#b45309;font-weight:600}
+.result{border-top:1px solid #e5e7eb;padding-top:8px}
+.result-head{display:flex;align-items:center;justify-content:space-between}
+.result h2{margin:10px 0}
+pre{white-space:pre-wrap;word-break:break-word;font:inherit;line-height:1.65;background:#fbfdff;border:1px solid #e5e7eb;border-radius:16px;padding:18px;margin:0}
+footer{text-align:center;color:#7a8494;margin-top:20px;font-size:14px}
+@media(max-width:560px){.card{padding:17px}#solveBtn{width:100%}.level{width:100%}select{width:100%}}
